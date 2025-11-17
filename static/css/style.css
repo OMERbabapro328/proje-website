@@ -59,3 +59,8 @@ body{
 .figure:hover{
     opacity: 0.8;
 }
+
+.leaf{
+    height: 50px;
+    width: 50px;
+}
